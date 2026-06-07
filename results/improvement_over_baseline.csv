@@ -1,0 +1,2 @@
+method,mean_latency_ms_improvement_pct,p95_latency_ms_improvement_pct,p99_latency_ms_improvement_pct,cold_start_rate_improvement_pct,deadline_miss_rate_improvement_pct,isolation_violation_rate_improvement_pct,mean_cost_proxy_improvement_pct
+predictive_isolation_scheduler,19.2,18.74,20.28,3.18,89.19,45.53,16.66
